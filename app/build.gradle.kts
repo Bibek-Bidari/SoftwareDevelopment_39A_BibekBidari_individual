@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.softwaredevelopment_39a_bibekbidari_individual"
+    namespace = "com.bibekbidari.bizora"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.softwaredevelopment_39a_bibekbidari_individual"
+        applicationId = "com.bibekbidari.bizora"
         minSdk = 31
         targetSdk = 37
         versionCode = 1
