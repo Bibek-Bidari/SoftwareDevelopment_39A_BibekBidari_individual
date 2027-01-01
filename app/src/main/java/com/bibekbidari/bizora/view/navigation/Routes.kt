@@ -1,11 +1,11 @@
 package com.bibekbidari.bizora.view.navigation
 
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ReceiptLong
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Inventory2
 import androidx.compose.material.icons.rounded.Menu
 import androidx.compose.material.icons.rounded.PointOfSale
-import androidx.compose.material.icons.rounded.ReceiptLong
 import androidx.compose.ui.graphics.vector.ImageVector
 import kotlinx.serialization.Serializable
 
@@ -71,7 +71,7 @@ enum class BottomNavTab(
     ),
     INVOICES(
         label = "Invoices",
-        icon = Icons.Rounded.ReceiptLong,
+        icon = Icons.AutoMirrored.Rounded.ReceiptLong,
         route = InvoicesRoute,
         qualifiedName = InvoicesRoute::class.qualifiedName ?: "",
     ),
